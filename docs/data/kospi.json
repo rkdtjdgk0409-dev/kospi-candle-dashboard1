@@ -2,11 +2,11 @@
   "name": "KOSPI",
   "ticker": "^KS11",
   "latest": {
-    "trade_date": "2026-11-26",
-    "close": 4711.2099609375,
-    "change_rate": 0.2916480432409996
+    "trade_date": "2026-11-27",
+    "close": 4915.68017578125,
+    "change_rate": 4.340078589982044
   },
-  "updated_at": "2026-11-28T02:25:03+09:00",
+  "updated_at": "2026-12-01T05:09:52+09:00",
   "data": [
     {
       "trade_date": "2000-01-04",
@@ -66196,7 +66196,7 @@
       "close": 5137.89013671875,
       "volume": 195700,
       "trade_value": null,
-      "change_rate": 1.3902522008568674
+      "change_rate": NaN
     },
     {
       "trade_date": "2026-11-20",
@@ -66247,6 +66247,16 @@
       "volume": 171000,
       "trade_value": null,
       "change_rate": 0.2916480432409996
+    },
+    {
+      "trade_date": "2026-11-27",
+      "open": 4728.7998046875,
+      "high": 4922.93994140625,
+      "low": 4682.43017578125,
+      "close": 4915.68017578125,
+      "volume": 187600,
+      "trade_value": null,
+      "change_rate": 4.340078589982044
     }
   ]
 }
